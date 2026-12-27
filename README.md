@@ -20,10 +20,12 @@ A title is built from the tab's focused pane:
 - **Position**: the number in front is the tab's position, the key that
   switches to it.
 
-If the title is too long, the branch goes first, then the activity is cut.
+If the title is too long, the branch goes first, then the activity is cut. If
+fewer than 12 characters would be left for the activity, the directory goes
+instead. A title without an activity is cut at its end.
 
-Panes are named too (without the position), which is what Herdr's goto panel
-lists them by.
+Panes are named too (without the position and the branch), which is what
+Herdr's goto panel lists them by.
 
 ## Your own names win
 
